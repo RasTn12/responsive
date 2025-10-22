@@ -1,0 +1,101 @@
+body{
+    margin: 0px;
+    font-size: 16px;
+}
+.main-container{
+    width: 100%;
+    max-width: 1800px;
+    margin: 0px auto;
+    font-size: 1em;
+}
+header , footer{
+    background-color: rgba(80, 31, 31, 0.8);
+    color: rgb(253, 249, 249);
+    padding: 20px;
+}
+header nav{
+    display: flex;
+}
+header nav a:hover{
+    
+    opacity: 0.6;
+    border: 1px solid rgb(209, 199, 193);
+    box-shadow: 5px 0px 5px rgb(38, 37, 37);
+}
+header nav a{
+    margin-right: 15px;
+    border-radius: 10px;
+    border: 1px solid white;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+main{
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+}
+main .content{
+    padding: 20px;
+}
+main .menu{
+    display: flex;
+    flex-direction: column;
+align-items:stretch;
+padding: 10px;
+}
+main .menu span{
+border-bottom: 1px solid #5b3030;
+margin-bottom: 8px;
+}
+main .content .cards{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+main .content .cards .card{
+    background-color: rgb(72, 33, 89);
+    padding: 50px 0px;
+    margin: 10px;
+    color: white;
+    font-size: 2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+main section{
+    overflow: hidden;
+}
+hr{
+    border-color: #b3a1a1;
+}
+@media screen and (max-width:900px){
+    main{grid-template-columns: 2fr 4fr;}
+    main .content .cards{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media screen and (max-width:600px){
+    main .menu{
+        display: none;
+    }
+    main{grid-template-columns: 1fr;}
+    main .content .cards{
+        grid-template-columns: 1fr;
+    }
+    header nav a{
+        font-size: 1.5em;
+    }
+    header nav{
+        flex-direction: column;
+        text-align: center;
+        gap: 2px;
+    }
+    header section{
+        font-size: 1.3rem;
+    }
+    .content>p{
+        font-size: 1.2rem;
+    }
+    .h1{
+        font-size: 1.8rem;
+    }
+}
